@@ -1,0 +1,21 @@
+{
+  "name": "쓰는 순간 영어",
+  "short_name": "순간영어",
+  "description": "한국말을 쓰면 영어 어순으로 바로 바뀌는 회화 연습 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF2F5",
+  "theme_color": "#EEF2F5",
+  "categories": ["education"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "오늘 복습", "short_name": "복습", "url": "./?tab=review" }
+  ]
+}
